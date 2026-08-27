@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "billingMonth": "December 2026",
+    "gmailAccount": "u/0",
+    "generatedAt": "2026-12-10T10:30:00Z"
+  },
+  "records": [
+    {
+      "recordId": "rec-001",
+      "uhid": "UHID-1001",
+      "patientName": "Rajesh Sharma",
+      "email": "rajesh.sharma@example.com",
+      "status": "matched",
+      "confidence": 0.98,
+      "gmailValues": { "email": "rajesh.sharma@example.com", "amount": 5000 },
+      "billingValues": { "amount": 5000 },
+      "differences": []
+    },
+    {
+      "recordId": "rec-002",
+      "uhid": "UHID-1002",
+      "patientName": "Priya Patel",
+      "email": "priya.patel@example.com",
+      "status": "matched",
+      "confidence": 0.99,
+      "gmailValues": { "email": "priya.patel@example.com", "amount": 5000 },
+      "billingValues": { "amount": 5000 },
+      "differences": []
+    },
+    {
+      "recordId": "rec-003",
+      "uhid": "UHID-1003",
+      "patientName": "Amit Kumar",
+      "email": "amit.kumar@example.com",
+      "status": "mismatch",
+      "confidence": 0.92,
+      "gmailValues": { "email": "amit.kumar@example.com", "amount": 4500, "customerName": "Amit Kumar" },
+      "billingValues": { "amount": 5000, "customerName": "Amit Kr." },
+      "differences": [{ "field": "amount", "billingValue": 5000, "gmailValue": 4500 }],
+      "mismatchField": "amount"
+    },
+    {
+      "recordId": "rec-004",
+      "uhid": "UHID-1004",
+      "patientName": "Sneha Gupta",
+      "email": "sneha.gupta@example.com",
+      "status": "manual_review",
+      "confidence": 0.75,
+      "gmailValues": { "email": "sneha.gupta@example.com", "amount": 7200 },
+      "billingValues": { "amount": 7500 },
+      "differences": [{ "field": "amount", "billingValue": 7500, "gmailValue": 7200 }],
+      "mismatchField": "amount"
+    },
+    {
+      "recordId": "rec-gmail-only",
+      "uhid": "UHID-GMAIL-ONLY",
+      "patientName": "Gmail Only Patient",
+      "email": "missing.in.billing@example.com",
+      "status": "missing_in_billing",
+      "confidence": 0.91,
+      "gmailValues": {
+        "email": "missing.in.billing@example.com",
+        "amount": 2500,
+        "testDate": "2026-12-08",
+        "tpa": "Sample TPA",
+        "insurer": "Sample Insurer",
+        "centre": "Chennai"
+      },
+      "billingValues": {},
+      "differences": []
+    }
+  ]
+}

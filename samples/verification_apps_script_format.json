@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-10T10:30:00Z",
+  "gmailAccount": "u/0",
+  "results": [
+    {
+      "uhid": "UHID-1001",
+      "patient": "Rajesh Sharma",
+      "gmailEmail": "rajesh.sharma@example.com",
+      "matchStatus": "matched",
+      "confidence": 0.98,
+      "gmailAmount": 5000,
+      "excelAmount": 5000
+    },
+    {
+      "uhid": "UHID-1003",
+      "patient": "Amit Kr.",
+      "gmailEmail": "amit.kumar@example.com",
+      "matchStatus": "mismatch",
+      "confidence": 0.92,
+      "gmailAmount": 4500,
+      "excelAmount": 5000,
+      "mismatchField": "amount"
+    },
+    {
+      "uhid": "UHID-GMAIL-ONLY",
+      "patient": "Gmail Only Patient",
+      "gmailEmail": "missing.in.billing@example.com",
+      "matchStatus": "missing_in_billing",
+      "confidence": 0.91,
+      "gmailAmount": 2500,
+      "testDate": "2026-12-08",
+      "tpa": "Sample TPA",
+      "insurer": "Sample Insurer",
+      "centre": "Chennai"
+    }
+  ]
+}
